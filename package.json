@@ -1,0 +1,36 @@
+{
+  "name": "benstory-prototype",
+  "version": "1.0.0",
+  "description": "Benstory website renewal prototype",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/noto-sans-kr": "5.3.2",
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "typescript": "6.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

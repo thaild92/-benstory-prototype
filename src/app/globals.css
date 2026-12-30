@@ -1,0 +1,66 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/noto-sans-kr";
+@import "@fontsource/be-vietnam-pro/400.css";
+@import "@fontsource/be-vietnam-pro/500.css";
+@import "@fontsource/be-vietnam-pro/600.css";
+@import "@fontsource/be-vietnam-pro/700.css";
+@import "tailwindcss";
+
+@theme {
+  --color-violet: #7954d1;
+  --color-violet-dark: #6240b9;
+  --color-pink: #e36bae;
+  --color-blue: #4389dc;
+  --color-lavender: #f1ebfc;
+  --color-soft-pink: #fcebf5;
+  --color-sky: #e9f2fd;
+  --color-navy: #242239;
+  --color-ink: #242239;
+  --color-muted: #666377;
+  --color-line: #e9e6ed;
+  --font-sans: "Inter Variable", "Be Vietnam Pro", "Noto Sans KR Variable", Arial, sans-serif;
+}
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+body { margin:0; color:var(--color-ink); background:white; font-family:var(--font-sans); -webkit-font-smoothing:antialiased; }
+html[lang="ko"] body { font-family:"Noto Sans KR Variable", "Inter Variable", Arial, sans-serif; word-break:keep-all; }
+html[lang="vi"] body { font-family:"Be Vietnam Pro", "Inter Variable", Arial, sans-serif; }
+::selection { color:#242239; background:#ded1fb; }
+:focus-visible { outline:3px solid #7954d1; outline-offset:4px; }
+button { cursor:pointer; }
+.wrap { width:min(100% - 3rem, 1200px); margin-inline:auto; }
+.section-pad { padding-block: clamp(4rem,8vw,7.5rem); }
+.eyebrow { color:var(--color-violet-dark); font-weight:700; font-size:.78rem; letter-spacing:.11em; text-transform:uppercase; }
+.heading { font-size:clamp(2rem,4.8vw,3.5rem); line-height:1.14; font-weight:650; letter-spacing:-.055em; text-wrap:balance; }
+html[lang="ko"] .heading { letter-spacing:-.035em; line-height:1.28; }
+.lead { color:var(--color-muted); line-height:1.85; font-size:clamp(1rem,1.3vw,1.125rem); }
+.btn-primary,.btn-outline { display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:3.2rem; padding:.8rem 1.35rem; border-radius:.5rem; font-size:.93rem; line-height:1.4; font-weight:650; transition:background .2s,transform .2s,color .2s,border .2s; }
+.btn-primary { background:var(--color-violet-dark); color:#fff; border:1px solid var(--color-violet-dark); }
+.btn-primary:hover { background:#4f2e9f; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--color-navy); border:1px solid #d8d5e0; }
+.btn-outline:hover { border-color:var(--color-violet); color:var(--color-violet-dark); }
+.skip-link { position:absolute; top:0; left:1rem; z-index:100; padding:1rem; background:#fff; transform:translateY(-110%); }
+.skip-link:focus { transform:translateY(0); }
+@media(max-width:640px) { .wrap { width:calc(100% - 2rem); } }
+@media(prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto!important; animation:none!important; transition:none!important; } }
+
+/* Neutral wireframe placeholder: diagonal strokes and centered label. */
+.media-placeholder {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #cdd2d5;
+  background-color: #dfe3e5;
+  background-image:
+    linear-gradient(to bottom right, transparent calc(50% - .45px), #adb5ba 50%, transparent calc(50% + .45px)),
+    linear-gradient(to top right, transparent calc(50% - .45px), #adb5ba 50%, transparent calc(50% + .45px));
+}
+.media-placeholder-label {
+  padding: .65rem 1.15rem;
+  background: #dfe3e5;
+  max-width: 90%;
+  color: #555f67;
+  text-align: center;
+  font-size: .875rem;
+  font-weight: 500;
+}
